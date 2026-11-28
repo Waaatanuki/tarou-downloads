@@ -1,7 +1,7 @@
-version: 4.0.7
+version: 4.0.8
 files:
-  - url: https://github.com/Waaatanuki/tarou-downloads/releases/download/4.0.7/Tarou-4.0.7-win-x64-setup.exe
-    sha512: LzUZtwbCGrslQltVZAQLv4AQ6fJoZrFU+fbegXtDLQDDjPmcbZaexckjQEtt5t/e1LmciUF/yNKVevlwIdxSEA==
-    size: 109333992
-path: https://github.com/Waaatanuki/tarou-downloads/releases/download/4.0.7/Tarou-4.0.7-win-x64-setup.exe
-sha512: LzUZtwbCGrslQltVZAQLv4AQ6fJoZrFU+fbegXtDLQDDjPmcbZaexckjQEtt5t/e1LmciUF/yNKVevlwIdxSEA==
+  - url: https://github.com/Waaatanuki/tarou-downloads/releases/download/4.0.8/Tarou-4.0.8-win-x64-setup.exe
+    sha512: ud3CWaFzOKwL/kxa8mTR0mAyInm8PHSc1I/e3RMp27bJrw36ZH5owy45lYpBFdXYdNmIoOqyD+9ph4oQJeBhGg==
+    size: 109336726
+path: https://github.com/Waaatanuki/tarou-downloads/releases/download/4.0.8/Tarou-4.0.8-win-x64-setup.exe
+sha512: ud3CWaFzOKwL/kxa8mTR0mAyInm8PHSc1I/e3RMp27bJrw36ZH5owy45lYpBFdXYdNmIoOqyD+9ph4oQJeBhGg==
